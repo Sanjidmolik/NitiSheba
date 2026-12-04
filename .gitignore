@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+# Local runtime data and user uploads must never be included in source control.
+data/*
+!data/.gitkeep
+storage/private/*
+!storage/private/.gitkeep
+*.sqlite
+*.sqlite3
+*.db
+uploads/
+storage/

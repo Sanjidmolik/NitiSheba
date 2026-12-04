@@ -1,0 +1,15 @@
+# NitiSheba — Implemented Feature Matrix (All 13 Modules)
+
+1. **Module 1 — Authentication & User Management** (`src/modules/authentication/`, `src/modules/user-profiles/`, `server/accounts/`, `server/user_profiles/`): Registration, login, logout, password reset request/confirm, email verification request/confirm, profile editing, avatar upload, role selection, admin account activation/suspension.
+2. **Module 2 — Public Website** (`src/layouts/PublicLayout.tsx`, `src/pages/home/`, `about/`, `legal-awareness/`, `contact/`): Editorial homepage, About NitiSheba, How It Works & Services, full Legal Awareness & FAQ explorer, interactive Contact form, EN/বাংলা switcher, clean footer.
+3. **Module 3 — Tenant Dashboard** (`src/modules/tenant-dashboard/`): Active leases, pending confirmations, monthly due alerts, recent receipts, active disputes.
+4. **Module 4 — Landlord Dashboard** (`src/modules/landlord-dashboard/`): Property summary, active leases, rent verification queue, one-click monthly rent reminders.
+5. **Module 5 — Property Management** (`src/modules/properties/`, `server/properties/`): Add, edit, delete (blocked if linked to agreements), room count, security deposit, floor area, availability status.
+6. **Module 6 — Rental Agreement Management** (`src/modules/rental-agreements/`, `server/agreements/`): Issue agreements, tenant confirmation, renewal chains (`parent_agreement_id`), termination, recordkeeping PDF export with non-legal-advice notice.
+7. **Module 7 — Rent Management** (`src/modules/rent-management/`, `server/payments/`): Ledger-only payment recording, monthly outstanding rent tracker, landlord verification, individual receipt PDF & full rent history report PDF.
+8. **Module 8 — Legal Awareness** (`src/modules/legal-resources/`, `server/legal_resources/`): Verified Bangladesh statutes (`Premises Rent Control Act, 1991`, `Transfer of Property Act, 1882`, `Registration Act, 1908`), Guides/FAQs/Notice Templates filters, bilingual search, educational disclaimer.
+9. **Module 9 — Dispute Management** (`src/modules/disputes/`, `server/disputes/`): All 9 dispute categories, private evidence upload/download, status workflow, dossier log, Dispute Summary PDF.
+10. **Module 10 — Online Mediation** (`src/modules/mediation/`, `server/mediation/`, `src/modules/mediator-dashboard/`): Mediator dashboard, session scheduling & mediator notes, settlement proposals, tenant/landlord dual acceptance, Settlement Certificate PDF.
+11. **Module 11 — Messaging System** (`src/modules/messaging/`, `server/messaging/`): Standalone conversations & messages, unread badges, direct messaging, dispute threads, protected attachment uploads.
+12. **Module 12 — Notification System** (`src/modules/notifications/`, `server/notifications/`): Notification inbox, unread filter, mark read/all read, monthly rent reminders.
+13. **Module 13 — Administrator Dashboard** (`src/modules/admin-dashboard/`, `server/admin/`): Role-by-role KPIs, mediator verification, neutral dispute assignment, user management, Legal CMS, audit logs, platform settings.
